@@ -1,0 +1,2 @@
+"use strict";var populations=document.querySelectorAll(".population"),numbers=Array.from(populations).map(function(t){return Number(t.textContent.replace(/,/g,""))}),total=numbers.reduce(function(t,e){return t+e},0),average=total/numbers.length;document.querySelector(".total-population").textContent=total.toLocaleString(),document.querySelector(".average-population").textContent=Math.round(average).toLocaleString();
+//# sourceMappingURL=js_get_data_DOM.7d723dd2.js.map
